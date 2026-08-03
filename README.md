@@ -72,8 +72,9 @@ All weather parameters are externalized in [`config/weather_profiles.json`](conf
 * **High-Precision Kinematics**: Uses continuous line-segment intersection math to ensure Mach 3.5+ interceptors score valid hits at high simulation speeds (1x to 20x).
 
 ### 5. MongoDB ODIN Catalog Integration
-* **Worldwide Equipment Guide Integration**: Standalone batch enricher ([`scripts/populate_scenario_from_mongo.py`](scripts/populate_scenario_from_mongo.py)) queries local MongoDB `odin` database (`worldwide_equipment_guide` with 4,027 equipment documents).
-* **Automated Scenario Enrichment**: Matches scenario entities against official military specs, populating `mongo_reference_id`, `mongo_equipment_name`, and `mongo_domain` metadata into JSON scenarios with zero runtime overhead.
+* **Worldwide Equipment Guide (WEG) Source**: Equipment metadata and catalog documents are sourced directly from the official **US Army TRADOC ODIN Worldwide Equipment Guide** ([`https://odin.t2com.army.mil/WEG`](https://odin.t2com.army.mil/WEG)).
+* **MongoDB Catalog Processing**: The standalone batch enricher ([`scripts/populate_scenario_from_mongo.py`](scripts/populate_scenario_from_mongo.py)) queries a local MongoDB `odin` database (`worldwide_equipment_guide` collection containing 4,027 ODIN equipment items).
+* **Automated Scenario Enrichment**: Matches scenario entities against official military specs, populating `mongo_reference_id`, `mongo_equipment_name`, and `mongo_domain` metadata directly into JSON scenarios with zero runtime overhead.
 
 ---
 
