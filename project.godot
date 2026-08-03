@@ -1,0 +1,24 @@
+config_version=5
+
+[application]
+
+config/name="SimDemo Constructive Simulation"
+config/description="Lightweight Constructive Simulation Core with MIL-STD-2525 Symbology, RF/Weather Degradation, and DIS Interoperability"
+run/main_scene="res://scenes/MainMap.tscn"
+config/features=PackedStringArray("4.7", "GDScript")
+
+[dotnet]
+
+project/assembly_name="SimDemo"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/resizable=true
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"

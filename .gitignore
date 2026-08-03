@@ -1,0 +1,22 @@
+# Godot 4 engine build & cache artifacts
+.godot/
+.import/
+export_presets.cfg
+
+# .NET / C# build output & temp files
+bin/
+obj/
+.mono/
+*.user
+*.userprefs
+*.suo
+
+# Python virtual environments & cache
+.venv/
+telemetry/.venv/
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
+Thumbs.db

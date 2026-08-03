@@ -1,0 +1,124 @@
+{
+  "weather_profiles": [
+    {
+      "name": "Clear",
+      "display_name": "☀️ Clear (100% Range)",
+      "radar_attenuation_factor": 1.00,
+      "eoir_attenuation_factor": 1.00,
+      "acoustic_attenuation_factor": 1.00,
+      "rf_attenuation_db_per_km": 0.0,
+      "optical_extinction_coeff": 0.05,
+      "sea_state": 1,
+      "rain_rate_mm_hr": 0.0,
+      "fog_density_g_m3": 0.0
+    },
+    {
+      "name": "MarineFog",
+      "display_name": "🌫️ Marine Fog (85% Range)",
+      "radar_attenuation_factor": 0.85,
+      "eoir_attenuation_factor": 0.40,
+      "acoustic_attenuation_factor": 0.80,
+      "rf_attenuation_db_per_km": 0.15,
+      "optical_extinction_coeff": 0.85,
+      "sea_state": 3,
+      "rain_rate_mm_hr": 0.0,
+      "fog_density_g_m3": 0.45
+    },
+    {
+      "name": "LightRain",
+      "display_name": "🌧️ Light Rain (75% Range)",
+      "radar_attenuation_factor": 0.75,
+      "eoir_attenuation_factor": 0.50,
+      "acoustic_attenuation_factor": 0.70,
+      "rf_attenuation_db_per_km": 0.35,
+      "optical_extinction_coeff": 0.50,
+      "sea_state": 3,
+      "rain_rate_mm_hr": 2.5,
+      "fog_density_g_m3": 0.10
+    },
+    {
+      "name": "HeavyRain",
+      "display_name": "🌧️ Heavy Rain / Wet Radome (55% Range)",
+      "radar_attenuation_factor": 0.55,
+      "eoir_attenuation_factor": 0.30,
+      "acoustic_attenuation_factor": 0.50,
+      "rf_attenuation_db_per_km": 1.25,
+      "optical_extinction_coeff": 1.40,
+      "sea_state": 5,
+      "rain_rate_mm_hr": 15.0,
+      "fog_density_g_m3": 0.20
+    },
+    {
+      "name": "DenseStorm",
+      "display_name": "🌩️ Dense Storm (35% Range)",
+      "radar_attenuation_factor": 0.35,
+      "eoir_attenuation_factor": 0.15,
+      "acoustic_attenuation_factor": 0.30,
+      "rf_attenuation_db_per_km": 3.50,
+      "optical_extinction_coeff": 3.20,
+      "sea_state": 7,
+      "rain_rate_mm_hr": 45.0,
+      "fog_density_g_m3": 0.90
+    },
+    {
+      "name": "ModerateEvaporativeDuct",
+      "display_name": "🌊 Moderate Evaporative Duct (+25% OTH Radar)",
+      "radar_attenuation_factor": 1.25,
+      "eoir_attenuation_factor": 0.90,
+      "acoustic_attenuation_factor": 1.15,
+      "rf_attenuation_db_per_km": -0.05,
+      "optical_extinction_coeff": 0.12,
+      "sea_state": 2,
+      "rain_rate_mm_hr": 0.0,
+      "fog_density_g_m3": 0.15
+    },
+    {
+      "name": "StrongEvaporativeDuct",
+      "display_name": "⚡ Strong Evaporative Duct (+50% OTH Radar)",
+      "radar_attenuation_factor": 1.50,
+      "eoir_attenuation_factor": 0.80,
+      "acoustic_attenuation_factor": 1.30,
+      "rf_attenuation_db_per_km": -0.12,
+      "optical_extinction_coeff": 0.20,
+      "sea_state": 3,
+      "rain_rate_mm_hr": 0.0,
+      "fog_density_g_m3": 0.25
+    },
+    {
+      "name": "StrongThermocline",
+      "display_name": "🌊 Strong Thermocline Layer (-80m Shadow Zone)",
+      "radar_attenuation_factor": 1.00,
+      "eoir_attenuation_factor": 1.00,
+      "acoustic_attenuation_factor": 0.35,
+      "rf_attenuation_db_per_km": 0.0,
+      "optical_extinction_coeff": 0.05,
+      "sea_state": 2,
+      "rain_rate_mm_hr": 0.0,
+      "fog_density_g_m3": 0.0
+    },
+    {
+      "name": "RoughSeaState",
+      "display_name": "🌬️ Rough Sea State 6 (Elevated Wenz Noise)",
+      "radar_attenuation_factor": 0.70,
+      "eoir_attenuation_factor": 0.60,
+      "acoustic_attenuation_factor": 0.40,
+      "rf_attenuation_db_per_km": 0.50,
+      "optical_extinction_coeff": 0.60,
+      "sea_state": 6,
+      "rain_rate_mm_hr": 5.0,
+      "fog_density_g_m3": 0.20
+    },
+    {
+      "name": "ConvergenceZone",
+      "display_name": "🎯 Deep Convergence Zone (+60% Passive Sonar)",
+      "radar_attenuation_factor": 1.00,
+      "eoir_attenuation_factor": 1.00,
+      "acoustic_attenuation_factor": 1.60,
+      "rf_attenuation_db_per_km": 0.0,
+      "optical_extinction_coeff": 0.05,
+      "sea_state": 2,
+      "rain_rate_mm_hr": 0.0,
+      "fog_density_g_m3": 0.0
+    }
+  ]
+}
